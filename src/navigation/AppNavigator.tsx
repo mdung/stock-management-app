@@ -8,7 +8,12 @@ import { ProductDetailScreen } from '../screens/products/ProductDetailScreen';
 import { CreateProductScreen } from '../screens/products/CreateProductScreen';
 import { StockInScreen } from '../screens/stock/StockInScreen';
 import { StockOutScreen } from '../screens/stock/StockOutScreen';
+import { StockAdjustmentScreen } from '../screens/stock/StockAdjustmentScreen';
 import { ScanScreen } from '../screens/scan/ScanScreen';
+import { CategoryListScreen } from '../screens/categories/CategoryListScreen';
+import { CreateCategoryScreen } from '../screens/categories/CreateCategoryScreen';
+import { SupplierListScreen } from '../screens/suppliers/SupplierListScreen';
+import { CreateSupplierScreen } from '../screens/suppliers/CreateSupplierScreen';
 import { useAuth } from '../context/AuthContext';
 import { LoadingSpinner } from '../components/common/LoadingSpinner';
 
@@ -31,7 +36,12 @@ export const AppNavigator: React.FC = () => {
             <Stack.Screen name="CreateProduct" component={CreateProductScreen} />
             <Stack.Screen name="StockIn" component={StockInScreen} />
             <Stack.Screen name="StockOut" component={StockOutScreen} />
+            <Stack.Screen name="StockAdjustment" component={StockAdjustmentScreen} />
             <Stack.Screen name="Scan" component={ScanScreen} />
+            <Stack.Screen name="CategoryList" component={CategoryListScreen} />
+            <Stack.Screen name="CreateCategory" component={CreateCategoryScreen} />
+            <Stack.Screen name="SupplierList" component={SupplierListScreen} />
+            <Stack.Screen name="CreateSupplier" component={CreateSupplierScreen} />
           </>
         ) : (
           <Stack.Screen name="Auth" component={AuthNavigator} />

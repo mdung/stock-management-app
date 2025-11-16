@@ -98,6 +98,26 @@ export const DashboardScreen: React.FC = () => {
             <Text style={styles.actionIcon}>📦</Text>
             <Text style={styles.actionText}>Products</Text>
           </TouchableOpacity>
+          <TouchableOpacity
+            style={styles.actionCard}
+            onPress={() => {
+              // @ts-ignore
+              navigation.navigate('CategoryList');
+            }}
+          >
+            <Text style={styles.actionIcon}>📁</Text>
+            <Text style={styles.actionText}>Categories</Text>
+          </TouchableOpacity>
+          <TouchableOpacity
+            style={styles.actionCard}
+            onPress={() => {
+              // @ts-ignore
+              navigation.navigate('SupplierList');
+            }}
+          >
+            <Text style={styles.actionIcon}>🏢</Text>
+            <Text style={styles.actionText}>Suppliers</Text>
+          </TouchableOpacity>
         </View>
       </View>
     </ScrollView>

@@ -18,7 +18,12 @@ export type RootStackParamList = {
   CreateProduct: undefined;
   StockIn: { productId?: string };
   StockOut: { productId?: string };
+  StockAdjustment: { productId?: string };
   Scan: undefined;
+  CategoryList: undefined;
+  CreateCategory: undefined;
+  SupplierList: undefined;
+  CreateSupplier: undefined;
 };
 
 declare global {
